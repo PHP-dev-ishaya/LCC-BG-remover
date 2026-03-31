@@ -1,0 +1,1 @@
+This project is a minimum visible project for an AI-powered mobile application that allows users to remove backgrounds from images instantly. It focuses on simplicity, speed and ease of use, without user authentication
